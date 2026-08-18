@@ -1,0 +1,39 @@
+pipeline:
+  name: "RBI RAG Extraction Pipeline"
+
+extraction:
+  # ---------------------------------------------------------
+  # CHOOSE YOUR ENGINE HERE
+  # Options: "pymupdf4llm" (Fast, Lightweight, Stable)
+  #          "docling" (Heavy, Smart Tables, requires more RAM)
+  # ---------------------------------------------------------
+  engine: "pymupdf4llm"
+
+  # Settings specifically for the Docling engine
+  docling:
+    do_ocr: false          # Set to true only if you have scanned PDFs + high RAM
+    table_mode: "fast"     # Options: "fast" or "accurate"
+
+  # Settings for pymupdf4llm
+  pymupdf4llm:
+    # Note: pymupdf4llm auto-detects OCR libraries if installed.
+    # For a true production "no-OCR" environment, ensure rapidocr is NOT installed.
+    show_progress: false
+
+  chunking:
+    max_chunk_chars: 1800
+    overlap_chars: 150
+    min_chunk_chars: 80
+
+  embedding:
+    # We use a local, high-quality embedding model
+    model_name: "BAAI/bge-small-en-v1.5"
+    batch_size: 32
+    vector_db_path: "data/vectorstore/chroma"
+    collection_name: "rbi_rag_chunks"
+
+  llm:
+    provider: "openrouter"
+    model_name: "nvidia/nemotron-3-nano-30b-a3b:free"
+    temperature: 0.1
+    max_tokens: 1024

@@ -1,0 +1,286 @@
+{
+  "created_at": "2026-08-11T10:15:17.886169+00:00",
+  "total_documents": 12,
+  "ok_documents": 2,
+  "warning_documents": 10,
+  "failed_documents": 0,
+  "total_chars": 829551,
+  "total_headings": 494,
+  "total_table_blocks": 140,
+  "results": [
+    {
+      "doc_id": "9658157f623bc8e8",
+      "file_name": "All India Financial Institutions – Cybersecurity, Technology Risk, Resilience and Assurance Framework.pdf",
+      "title": "All India Financial Institutions – Cybersecurity, Technology Risk, Resilience and Assurance Framework",
+      "markdown_path": "C:\\Users\\jay.patil\\Desktop\\rbi-rag\\data\\processed\\markdown\\All India Financial Institutions – Cybersecurity, Technology Risk, Resilience and Assurance Framework.md",
+      "file_path": "C:\\Users\\jay.patil\\Desktop\\rbi-rag\\data\\processed\\markdown\\All India Financial Institutions – Cybersecurity, Technology Risk, Resilience and Assurance Framework.md",
+      "status": "warning",
+      "issues": [
+        "possible_repeated_header_footer"
+      ],
+      "char_count": 91510,
+      "line_count": 1271,
+      "heading_count": 55,
+      "table_line_count": 65,
+      "table_block_count": 3,
+      "repeated_lines": [
+        {
+          "line": "**RBI (AIFIs – Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026**",
+          "count": 49
+        }
+      ],
+      "preview": "# भारतीय �रज़वर ब�क ् **Reserve Bank of India**   RBI/DoS/2026-27/456 DoS.CO.CSITEG.50 /31.01.015/2026-27 July 31, 2026   ## **Reserve Bank of India (All India Financial Institutions – Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026**   ## **Table of Contents**  "
+    },
+    {
+      "doc_id": "5502230de716c601",
+      "file_name": "Commercial Banks - Asset Classification, Provisioning and income recognition.pdf",
+      "title": "Commercial Banks - Asset Classification, Provisioning and income recognition",
+      "markdown_path": "C:\\Users\\jay.patil\\Desktop\\rbi-rag\\data\\processed\\markdown\\Commercial Banks - Asset Classification, Provisioning and income recognition.md",
+      "file_path": "C:\\Users\\jay.patil\\Desktop\\rbi-rag\\data\\processed\\markdown\\Commercial Banks - Asset Classification, Provisioning and income recognition.md",
+      "status": "warning",
+      "issues": [
+        "possible_repeated_header_footer"
+      ],
+      "char_count": 157339,
+      "line_count": 2168,
+      "heading_count": 90,
+      "table_line_count": 368,
+      "table_block_count": 39,
+      "repeated_lines": [
+        {
+          "line": "|---|---|",
+          "count": 12
+        },
+        {
+          "line": "_Reserve Bank of India (Commercial Banks-Asset Classification, Provisioning and Income Recognition) Directions, 2026_",
+          "count": 80
+        }
+      ],
+      "preview": "# भारतीय Rud बैंक   ## **__________________RESERVE BANK OF INDIA_________________**   **<u>www.rbi.org.in</u>**   RBI/DOR/2026-27/398   DOR.STR.REC.No.6/21.06.011/2026-27                                               April 27, 2026   ### **Reserve Bank of India (Commercial Banks - Asset Classificati"
+    },
+    {
+      "doc_id": "475c7a073b94571a",
+      "file_name": "Commercial Banks - Capital Charge for Credit Risk –Standardised Approach.pdf",
+      "title": "Commercial Banks - Capital Charge for Credit Risk –Standardised Approach",
+      "markdown_path": "C:\\Users\\jay.patil\\Desktop\\rbi-rag\\data\\processed\\markdown\\Commercial Banks - Capital Charge for Credit Risk –Standardised Approach.md",
+      "file_path": "C:\\Users\\jay.patil\\Desktop\\rbi-rag\\data\\processed\\markdown\\Commercial Banks - Capital Charge for Credit Risk –Standardised Approach.md",
+      "status": "warning",
+      "issues": [
+        "possible_repeated_header_footer"
+      ],
+      "char_count": 173650,
+      "line_count": 2263,
+      "heading_count": 87,
+      "table_line_count": 231,
+      "table_block_count": 36,
+      "repeated_lines": [
+        {
+          "line": "|---|---|---|",
+          "count": 10
+        },
+        {
+          "line": "_Reserve Bank of India (Commercial Banks - Capital Charge for Credit Risk – Standardised Approach) Directions, 2026_",
+          "count": 84
+        }
+      ],
+      "preview": "# भारतीय �रजवर् बैंक   # **__________________RESERVE BANK OF INDIA_________________**   **<u>www.rbi.org.in</u>**   RBI/DOR/2026-27/397 DOR.CRE.REC 5/21.06.201/2026-27   April 27, 2026   ## **Reserve Bank of India (Commercial Banks - Capital Charge for Credit Risk – Standardised Approach) Directions"
+    },
+    {
+      "doc_id": "8add83ff0207fc1d",
+      "file_name": "Commercial Banks - Compliance Function Directions.pdf",
+      "title": "Commercial Banks - Compliance Function Directions",
+      "markdown_path": "C:\\Users\\jay.patil\\Desktop\\rbi-rag\\data\\processed\\markdown\\Commercial Banks - Compliance Function Directions.md",
+      "file_path": "C:\\Users\\jay.patil\\Desktop\\rbi-rag\\data\\processed\\markdown\\Commercial Banks - Compliance Function Directions.md",
+      "status": "warning",
+      "issues": [
+        "possible_repeated_header_footer"
+      ],
+      "char_count": 39847,
+      "line_count": 488,
+      "heading_count": 27,
+      "table_line_count": 29,
+      "table_block_count": 2,
+      "repeated_lines": [
+        {
+          "line": "**RBI (CBs - Compliance Function) Directions, 2026**",
+          "count": 21
+        }
+      ],
+      "preview": "# भारतीय �रज़वर ब�क ् **Reserve Bank of India**   RBI/DoS/2026-27/408 DoS.CO.PPG.2/11.01.005/2026-27 July 31, 2026   ## **Reserve Bank of India (Commercial Banks - Compliance Function) Directions, 2026**   ## **Table of Contents**   |**Introduction ...................................................."
+    },
+    {
+      "doc_id": "226fead073961971",
+      "file_name": "Commercial Banks - Internal Audit Function.pdf",
+      "title": "Commercial Banks - Internal Audit Function",
+      "markdown_path": "C:\\Users\\jay.patil\\Desktop\\rbi-rag\\data\\processed\\markdown\\Commercial Banks - Internal Audit Function.md",
+      "file_path": "C:\\Users\\jay.patil\\Desktop\\rbi-rag\\data\\processed\\markdown\\Commercial Banks - Internal Audit Function.md",
+      "status": "warning",
+      "issues": [
+        "possible_repeated_header_footer"
+      ],
+      "char_count": 27255,
+      "line_count": 395,
+      "heading_count": 24,
+      "table_line_count": 29,
+      "table_block_count": 2,
+      "repeated_lines": [
+        {
+          "line": "**RBI (CBs – Internal Audit Function) Directions, 2026**",
+          "count": 15
+        }
+      ],
+      "preview": "# **भारतीय �रज़वर् बैंक Reserve Bank of India**   RBI/DoS/2026-27/413 DoS.CO.PPG.7/11.01.005/2026-27 July 31, 2026   ## **Reserve Bank of India (Commercial Banks - Internal Audit Function) Directions, 2026**   ## **Table of Contents**   |**Introduction ................................................"
+    },
+    {
+      "doc_id": "5e045948c84eb8f7",
+      "file_name": "Commercial Banks – Concurrent Audit Directions.pdf",
+      "title": "Commercial Banks – Concurrent Audit Directions",
+      "markdown_path": "C:\\Users\\jay.patil\\Desktop\\rbi-rag\\data\\processed\\markdown\\Commercial Banks – Concurrent Audit Directions.md",
+      "file_path": "C:\\Users\\jay.patil\\Desktop\\rbi-rag\\data\\processed\\markdown\\Commercial Banks – Concurrent Audit Directions.md",
+      "status": "ok",
+      "issues": [],
+      "char_count": 14474,
+      "line_count": 234,
+      "heading_count": 19,
+      "table_line_count": 18,
+      "table_block_count": 1,
+      "repeated_lines": [],
+      "preview": "# भारतीय �रज़वर बै ् क ं **Reserve Bank of India**   RBI/DoS/2026-27/409 DoS.CO.ARG.3/08.91.021/2026-27 July 31, 2026   ## **Reserve Bank of India (Commercial Banks – Concurrent Audit) Directions, 2026**   ## **Table of Contents**   |**Chapter I - Preliminary ........................................."
+    },
+    {
+      "doc_id": "9ed7827af0b3925b",
+      "file_name": "Commercial Banks – Digital Payment Security Controls Directions.pdf",
+      "title": "Commercial Banks – Digital Payment Security Controls Directions",
+      "markdown_path": "C:\\Users\\jay.patil\\Desktop\\rbi-rag\\data\\processed\\markdown\\Commercial Banks – Digital Payment Security Controls Directions.md",
+      "file_path": "C:\\Users\\jay.patil\\Desktop\\rbi-rag\\data\\processed\\markdown\\Commercial Banks – Digital Payment Security Controls Directions.md",
+      "status": "warning",
+      "issues": [
+        "possible_repeated_header_footer"
+      ],
+      "char_count": 56837,
+      "line_count": 706,
+      "heading_count": 23,
+      "table_line_count": 22,
+      "table_block_count": 1,
+      "repeated_lines": [
+        {
+          "line": "**RBI (CBs – Digital Payment Security Controls) Directions, 2026**",
+          "count": 31
+        }
+      ],
+      "preview": "# भारतीय �रज़वर ब�क ् **Reserve Bank of India**   RBI/DoS/2026-27/411 DoS.CO.CSITEG.5/31.01.015/2026-27 July 31, 2026   ## **Reserve Bank of India (Commercial Banks – Digital Payment Security Controls) Directions, 2026**   ## **Table of Contents**   |**Chapter I - Preliminary ........................"
+    },
+    {
+      "doc_id": "cc99949ff53030c0",
+      "file_name": "Commercial Banks – Fraud Risk Management.pdf",
+      "title": "Commercial Banks – Fraud Risk Management",
+      "markdown_path": "C:\\Users\\jay.patil\\Desktop\\rbi-rag\\data\\processed\\markdown\\Commercial Banks – Fraud Risk Management.md",
+      "file_path": "C:\\Users\\jay.patil\\Desktop\\rbi-rag\\data\\processed\\markdown\\Commercial Banks – Fraud Risk Management.md",
+      "status": "warning",
+      "issues": [
+        "possible_repeated_header_footer"
+      ],
+      "char_count": 42539,
+      "line_count": 540,
+      "heading_count": 30,
+      "table_line_count": 40,
+      "table_block_count": 3,
+      "repeated_lines": [
+        {
+          "line": "**RBI (CBs - Fraud Risk Management) Directions, 2026**",
+          "count": 24
+        }
+      ],
+      "preview": "# भारतीय �रज़वर ् बैक ं **<u>Reserve Bank of India</u>**   RBI/DoS/2026-27/412   DoS.CO.FMG.6/23.04.001/2026-27 July 31, 2026   ## **Reserve Bank of India (Commercial Banks – Fraud Risk Management) Directions, 2026**   ## **Table of Contents**   |**Chapter I - Preliminary ............................"
+    },
+    {
+      "doc_id": "861821ae1e71b3c9",
+      "file_name": "Commercial Banks – Miscellaneous.pdf",
+      "title": "Commercial Banks – Miscellaneous Supervisory Directions",
+      "markdown_path": "C:\\Users\\jay.patil\\Desktop\\rbi-rag\\data\\processed\\markdown\\Commercial Banks – Miscellaneous.md",
+      "file_path": "C:\\Users\\jay.patil\\Desktop\\rbi-rag\\data\\processed\\markdown\\Commercial Banks – Miscellaneous.md",
+      "status": "warning",
+      "issues": [
+        "possible_repeated_header_footer"
+      ],
+      "char_count": 63505,
+      "line_count": 897,
+      "heading_count": 47,
+      "table_line_count": 71,
+      "table_block_count": 5,
+      "repeated_lines": [
+        {
+          "line": "**RBI (CBs – Miscellaneous) Supervisory Directions, 2026**",
+          "count": 36
+        }
+      ],
+      "preview": "# भारतीय �रज़वर ब�क ् **Reserve Bank of India**   RBI/DoS/2026-27/416 DoS.CO.PPG.10/11.01.005/2026-27 July 31, 2026   ## **Reserve Bank of India (Commercial Banks – Miscellaneous) Supervisory Directions, 2026**   ## **Table of Contents**   |**Chapter I - Preliminary .................................."
+    },
+    {
+      "doc_id": "15f0b85d323c7d12",
+      "file_name": "Commercial Banks – Prudential Norms on Declaration of Dividend and Remittances of Profits.pdf",
+      "title": "Commercial Banks – Prudential Norms on Declaration of Dividend and Remittances of Profits",
+      "markdown_path": "C:\\Users\\jay.patil\\Desktop\\rbi-rag\\data\\processed\\markdown\\Commercial Banks – Prudential Norms on Declaration of Dividend and Remittances of Profits.md",
+      "file_path": "C:\\Users\\jay.patil\\Desktop\\rbi-rag\\data\\processed\\markdown\\Commercial Banks – Prudential Norms on Declaration of Dividend and Remittances of Profits.md",
+      "status": "ok",
+      "issues": [],
+      "char_count": 17762,
+      "line_count": 302,
+      "heading_count": 27,
+      "table_line_count": 74,
+      "table_block_count": 7,
+      "repeated_lines": [],
+      "preview": "# **भारतीय �रज़वर् बैंक** <u>RESERVE BANK OF INDIA</u>   RBI/2025-26/387   DOR.ACC.REC.No.427/21.02.067/2025-26 March 10, 2026   ## **Reserve Bank of India (Commercial Banks – Prudential Norms on Declaration of Dividend and Remittances of Profits) Directions, 2026**   ## **Table of Contents**   |**In"
+    },
+    {
+      "doc_id": "a06925127d98c226",
+      "file_name": "Commercial Banks – Statutory Audit.pdf",
+      "title": "Commercial Banks – Statutory Audit",
+      "markdown_path": "C:\\Users\\jay.patil\\Desktop\\rbi-rag\\data\\processed\\markdown\\Commercial Banks – Statutory Audit.md",
+      "file_path": "C:\\Users\\jay.patil\\Desktop\\rbi-rag\\data\\processed\\markdown\\Commercial Banks – Statutory Audit.md",
+      "status": "warning",
+      "issues": [
+        "possible_repeated_header_footer"
+      ],
+      "char_count": 105776,
+      "line_count": 1319,
+      "heading_count": 47,
+      "table_line_count": 320,
+      "table_block_count": 28,
+      "repeated_lines": [
+        {
+          "line": "**RBI (CBs – Statutory Audit) Directions, 2026**",
+          "count": 60
+        },
+        {
+          "line": "|---|---|---|",
+          "count": 15
+        }
+      ],
+      "preview": "# भारतीय �रज़वर बै ् क ं **<u>Reserve Bank of India</u>**   RBI/DoS/2026-27/414   DoS.CO.ARG.8/08.91.001/2026-27 July 31, 2026   ## **Reserve Bank of India (Commercial Banks – Statutory Audit) Directions, 2026**   ## **Table of Contents**   |**Chapter I - Preliminary ................................."
+    },
+    {
+      "doc_id": "ca25c8082d031ce1",
+      "file_name": "Commercial Banks – Supervisory Returns.pdf",
+      "title": "Commercial Banks – Supervisory Returns",
+      "markdown_path": "C:\\Users\\jay.patil\\Desktop\\rbi-rag\\data\\processed\\markdown\\Commercial Banks – Supervisory Returns.md",
+      "file_path": "C:\\Users\\jay.patil\\Desktop\\rbi-rag\\data\\processed\\markdown\\Commercial Banks – Supervisory Returns.md",
+      "status": "warning",
+      "issues": [
+        "possible_repeated_header_footer"
+      ],
+      "char_count": 39057,
+      "line_count": 423,
+      "heading_count": 18,
+      "table_line_count": 137,
+      "table_block_count": 13,
+      "repeated_lines": [
+        {
+          "line": "**RBI (CBs – Supervisory Returns) Directions, 2026**",
+          "count": 19
+        }
+      ],
+      "preview": "# भारतीय �रज़वर ब�क ् **Reserve Bank of India**   RBI/DoS/2026-27/415 DoS.CO.DSG.9/33.01.001/2026-27 July 31, 2026   ## **Reserve Bank of India (Commercial Banks – Supervisory Returns) Directions, 2026**   ## **Table of Contents**   |**Chapter I - Preliminary ........................................."
+    }
+  ]
+}

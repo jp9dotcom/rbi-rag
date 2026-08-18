@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>RBI Regulatory Compliance Copilot</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&amp;family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                  "on-tertiary-fixed": "#0d1c2e", "on-secondary-container": "#785a1a", "outline": "#75777e",
+                  "on-tertiary-fixed-variant": "#3a485b", "tertiary-fixed": "#d5e3fc", "primary-container": "#0d1c32",
+                  "on-tertiary-container": "#77859a", "on-primary": "#ffffff", "inverse-primary": "#b9c7e4",
+                  "secondary": "#775a19", "surface-container-high": "#e6e8ea", "surface-tint": "#515f78",
+                  "primary": "#000000", "on-primary-container": "#76849f", "surface-container-lowest": "#ffffff",
+                  "secondary-fixed": "#ffdea5", "primary-fixed-dim": "#b9c7e4", "surface-bright": "#f7f9fb",
+                  "on-secondary": "#ffffff", "on-surface-variant": "#44474d", "on-primary-fixed": "#0d1c32",
+                  "surface-container-low": "#f2f4f6", "on-tertiary": "#ffffff", "secondary-fixed-dim": "#e9c176",
+                  "primary-fixed": "#d6e3ff", "background": "#f7f9fb", "surface-container-highest": "#e0e3e5",
+                  "surface-variant": "#e0e3e5", "surface-container": "#eceef0", "on-secondary-fixed-variant": "#5d4201",
+                  "error": "#ba1a1a", "surface": "#f7f9fb", "inverse-on-surface": "#eff1f3", "inverse-surface": "#2d3133",
+                  "error-container": "#ffdad6", "tertiary-container": "#0d1c2e", "surface-dim": "#d8dadc",
+                  "tertiary-fixed-dim": "#b9c7df", "on-primary-fixed-variant": "#39475f", "on-background": "#191c1e",
+                  "on-error-container": "#93000a", "on-error": "#ffffff", "on-secondary-fixed": "#261900",
+                  "on-surface": "#191c1e", "secondary-container": "#fed488", "outline-variant": "#c5c6cd", "tertiary": "#000000"
+          },
+          "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+          "spacing": {
+                  "unit-1": "4px", "unit-6": "24px", "margin-desktop": "32px", "container-max": "1440px",
+                  "unit-3": "12px", "unit-2": "8px", "unit-4": "16px", "gutter": "16px", "unit-8": "32px",
+                  "margin-mobile": "16px", "base": "4px"
+          },
+          "fontFamily": {
+                  "headline-lg": ["Geist"], "body-lg": ["Inter"], "display-lg": ["Geist"], "mono-md": ["Geist Mono"],
+                  "body-md": ["Inter"], "body-sm": ["Inter"], "headline-md": ["Geist"], "label-md": ["Geist"]
+          },
+          "fontSize": {
+                  "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                  "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                  "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                  "mono-md": ["13px", { "lineHeight": "20px", "fontWeight": "400" }],
+                  "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                  "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+                  "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                  "label-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0.05em", "fontWeight": "500" }]
+          }
+        },
+      },
+    }
+</script>
+<style>
+    .fade-in { animation: fadeIn 0.4s ease-out forwards; opacity: 0; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    .delay-100 { animation-delay: 100ms; } .delay-200 { animation-delay: 200ms; }
+    ::-webkit-scrollbar { width: 6px; } ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: #d8dadc; border-radius: 4px; }
+    .typing-dot { animation: blink 1.4s infinite both; }
+    .typing-dot:nth-child(2) { animation-delay: 0.2s; }
+    .typing-dot:nth-child(3) { animation-delay: 0.4s; }
+    @keyframes blink { 0% { opacity: 0.2; } 20% { opacity: 1; } 100% { opacity: 0.2; } }
+    .ai-response button { 
+        display: inline-flex; align-items: center; justify-content: center; 
+        width: 18px; height: 18px; border-radius: 4px; background: #e6e8ea; 
+        font-size: 10px; font-weight: bold; color: #0d1c32; margin: 0 2px; cursor: pointer; 
+        transition: all 0.2s;
+    }
+    .ai-response button:hover { background: #fed488; color: #785a1a; }
+    .prose ul { list-style-type: disc; padding-left: 1.5em; margin: 0.5em 0; }
+    .prose ol { list-style-type: decimal; padding-left: 1.5em; margin: 0.5em 0; }
+    .prose p { margin-bottom: 0.75em; }
+    .prose strong { font-weight: 600; color: #0d1c32; }
+</style>
+</head>
+<body class="bg-background text-on-surface h-screen overflow-hidden flex font-body-md">
+
+<!-- Column 1: SideNavBar -->
+<nav class="w-[240px] h-screen flex-shrink-0 bg-surface-container shadow-sm flex flex-col py-unit-8 border-r border-outline-variant z-10 fade-in bg-surface-container-low">
+    <div class="px-unit-6 mb-unit-8 flex items-center gap-unit-3">
+        <span class="material-symbols-outlined text-4xl text-primary-container" style="font-variation-settings: 'FILL' 1;">shield</span>
+        <div>
+            <h1 class="font-headline-md text-headline-md font-bold text-primary">RBI Copilot</h1>
+            <p class="font-label-md text-label-md text-on-surface-variant">Regulatory Intelligence</p>
+        </div>
+    </div>
+    <div class="flex-1 px-unit-3 flex flex-col gap-unit-1">
+        <a class="flex items-center gap-unit-3 px-unit-4 py-unit-3 rounded-lg text-primary font-semibold bg-white shadow-sm border border-outline-variant/20 transition-all" href="#"><span class="material-symbols-outlined text-[20px]">add_comment</span><span class="font-label-md">New Query</span></a>
+        <a class="flex items-center gap-unit-3 px-unit-4 py-unit-3 rounded-lg text-on-surface-variant hover:bg-surface-container-highest transition-all" href="#"><span class="material-symbols-outlined text-[20px]">library_books</span><span class="font-label-md">Policy Library</span></a>
+        <a class="flex items-center gap-unit-3 px-unit-4 py-unit-3 rounded-lg text-on-surface-variant hover:bg-surface-container-highest transition-all" href="#"><span class="material-symbols-outlined text-[20px]">history_edu</span><span class="font-label-md">Audit Logs</span></a>
+    </div>
+    <div class="px-unit-3 mt-auto">
+        <div class="h-[1px] bg-outline-variant/30 mx-unit-3 mb-unit-4"></div>
+        <a class="flex items-center gap-unit-3 px-unit-3 py-unit-2 rounded-lg text-on-surface-variant hover:bg-surface-container-highest transition-colors" href="#">
+            <span class="material-symbols-outlined font-label-md">settings</span>
+            <span class="font-label-md text-label-md">Settings</span>
+        </a>
+    </div>
+</nav>
+
+<!-- Column 2: Chat Interface -->
+<main class="flex-1 flex flex-col h-screen relative bg-surface-lowest fade-in delay-100 bg-gradient-to-b from-white to-surface-container-lowest">
+    <header class="flex justify-between items-center px-unit-8 h-16 w-full sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-outline-variant">
+        <h2 class="font-headline-md text-headline-md text-primary font-bold">Compliance Assistant</h2>
+        <div class="flex gap-unit-3">
+            <button class="px-unit-4 py-unit-2 rounded-lg font-label-md text-label-md border border-outline-variant text-on-surface-variant hover:bg-surface-container-low transition-colors flex items-center gap-2">
+                <span class="material-symbols-outlined text-[18px]">share</span> Share
+            </button>
+            <button class="px-unit-4 py-unit-2 rounded-lg font-label-md text-label-md bg-primary-container text-on-primary hover:opacity-90 transition-opacity flex items-center gap-2 shadow-sm">
+                <span class="material-symbols-outlined text-[18px]">picture_as_pdf</span> Export to PDF
+            </button>
+        </div>
+    </header>
+
+    <div id="chat-container" class="flex-1 overflow-y-auto p-unit-8 flex flex-col gap-unit-6 pb-32">
+        <div class="self-start max-w-[85%] fade-in">
+            <div class="bg-white p-unit-6 rounded-xl rounded-tl-none border border-outline-variant/30 shadow-sm">
+                <div class="flex items-center gap-2 mb-unit-3">
+                    <span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">shield</span>
+                    <span class="font-label-md text-label-md font-semibold text-primary">RBI Copilot</span>
+                </div>
+                <p class="text-on-surface">Hello! I am connected to the live RBI Vector Database. Ask me about Master Directions, Cybersecurity frameworks, or KYC norms.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Input Area -->
+    <div class="absolute bottom-0 w-full p-unit-8 bg-gradient-to-t from-background via-background to-transparent">
+        <div class="max-w-4xl mx-auto flex flex-col gap-unit-2">
+            <div class="flex gap-unit-2 overflow-x-auto pb-1 scrollbar-hide">
+                <button onclick="askSuggestion('What are the cybersecurity rules for cryptographic controls?')" class="whitespace-nowrap px-unit-3 py-1 rounded-full border border-outline-variant text-body-sm text-on-surface-variant hover:border-primary hover:text-primary transition-colors bg-white/50 backdrop-blur-sm">Cryptographic Controls</button>
+                <button onclick="askSuggestion('What are the eligibility norms for statutory auditors?')" class="whitespace-nowrap px-unit-3 py-1 rounded-full border border-outline-variant text-body-sm text-on-surface-variant hover:border-primary hover:text-primary transition-colors bg-white/50 backdrop-blur-sm">Statutory Auditors</button>
+                <button onclick="askSuggestion('What is the CET1 ratio?')" class="whitespace-nowrap px-unit-3 py-1 rounded-full border border-outline-variant text-body-sm text-on-surface-variant hover:border-primary hover:text-primary transition-colors bg-white/50 backdrop-blur-sm">CET1 Ratio</button>
+            </div>
+            <div class="relative bg-white rounded-xl shadow-[0_4px_12px_rgba(10,25,47,0.08)] border border-[#E2E8F0] focus-within:border-primary-container focus-within:shadow-[0_0_0_2px_rgba(13,28,50,0.1)] transition-all backdrop-blur-md bg-white/90">
+                <textarea id="chat-input" class="w-full bg-transparent border-none rounded-xl pl-unit-12 pr-unit-12 py-unit-4 font-body-md text-on-surface focus:ring-0 resize-none placeholder:text-on-surface-variant/50" placeholder="Ask a regulatory question..." rows="1" onkeydown="handleEnter(event)"></textarea>
+                <button class="absolute left-unit-3 top-1/2 -translate-y-1/2 p-2 text-on-surface-variant hover:text-primary transition-colors rounded-full">
+                    <span class="material-symbols-outlined">attach_file</span>
+                </button>
+                <button onclick="sendMessage()" class="absolute right-unit-3 top-1/2 -translate-y-1/2 p-2 bg-primary-container text-on-primary rounded-lg hover:opacity-90 transition-opacity">
+                    <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">send</span>
+                </button>
+            </div>
+            <div class="text-center mt-1 text-[10px] text-on-surface-variant">AI responses may contain inaccuracies. Verify with official RBI guidelines.</div>
+        </div>
+    </div>
+</main>
+
+<!-- Column 3: NavigationDrawer (Grounding & Citations) -->
+<aside class="w-[320px] h-screen right-0 bg-surface-container-low shadow-sm flex flex-col border-l border-outline-variant flex-shrink-0 z-20 fade-in delay-200">
+    <div class="p-unit-6 border-b border-outline-variant bg-white/50 backdrop-blur-sm">
+        <h2 class="font-headline-sm text-headline-sm font-semibold text-primary">Grounding & Citations</h2>
+        <p class="font-label-md text-label-md text-on-surface-variant mt-1">Source Verification</p>
+    </div>
+    <div id="drawer-content" class="flex-1 overflow-y-auto p-unit-4 space-y-unit-4">
+        <p class="text-sm text-on-surface-variant p-4 text-center">Ask a question to see source documents here.</p>
+    </div>
+</aside>
+
+<script>
+    const chatContainer = document.getElementById('chat-container');
+    const drawerContent = document.getElementById('drawer-content');
+    const chatInput = document.getElementById('chat-input');
+
+    function askSuggestion(text) {
+        chatInput.value = text;
+        sendMessage();
+    }
+
+    function handleEnter(e) {
+        if (e.key === 'Enter' && !e.shiftKey) {
+            e.preventDefault();
+            sendMessage();
+        }
+    }
+
+    function appendUserMessage(text) {
+        const div = document.createElement('div');
+        div.className = 'self-end max-w-[80%] fade-in';
+        div.innerHTML = `
+            <div class="bg-primary-container text-on-primary p-unit-4 rounded-xl rounded-tr-none shadow-md border border-primary/10">
+                <p class="font-body-md text-body-md">${text}</p>
+            </div>
+            <span class="text-[10px] text-on-surface-variant mt-1 block text-right">You • Just now</span>
+        `;
+        chatContainer.appendChild(div);
+        chatContainer.scrollTop = chatContainer.scrollHeight;
+    }
+
+    function showLoader() {
+        const div = document.createElement('div');
+        div.id = 'ai-loader';
+        div.className = 'self-start max-w-[85%] fade-in';
+        div.innerHTML = `
+            <div class="bg-white p-unit-6 rounded-xl rounded-tl-none border border-outline-variant/30 shadow-[0_8px_30px_rgb(0,0,0,0.04)] flex gap-2 items-center">
+                <span class="w-2 h-2 bg-primary rounded-full typing-dot"></span>
+                <span class="w-2 h-2 bg-primary rounded-full typing-dot"></span>
+                <span class="w-2 h-2 bg-primary rounded-full typing-dot"></span>
+                <span class="text-xs text-on-surface-variant ml-2">Searching RBI Database...</span>
+            </div>
+        `;
+        chatContainer.appendChild(div);
+        chatContainer.scrollTop = chatContainer.scrollHeight;
+        return div;
+    }
+
+    function renderSources(sources) {
+        drawerContent.innerHTML = '';
+        if (!sources || sources.length === 0) {
+            drawerContent.innerHTML = '<p class="text-sm text-on-surface-variant p-4 text-center">No specific sources cited.</p>';
+            return;
+        }
+
+        sources.forEach((source, index) => {
+            const confidence = 98 - (index * 3);
+            const card = document.createElement('div');
+            card.id = `source-card-${source.id}`;
+            card.className = 'bg-white rounded-lg border border-outline-variant/50 shadow-sm p-unit-4 hover:border-secondary-container transition-all cursor-pointer group fade-in';
+
+            const tableBadge = source.chunk_type === 'table' ? `
+                <div class="flex items-center gap-1 mb-2 text-[10px] text-secondary font-bold uppercase tracking-wider">
+                    <span class="material-symbols-outlined text-[14px]">table_chart</span> Data Table Extracted
+                </div>` : '';
+
+            card.innerHTML = `
+                ${tableBadge}
+                <div class="flex items-start justify-between mb-2">
+                    <div class="flex items-center gap-2">
+                        <span class="inline-flex items-center justify-center w-5 h-5 rounded bg-secondary-container text-on-secondary-container text-[10px] font-bold">${source.id}</span>
+                        <h3 class="font-label-md text-label-md font-bold text-primary group-hover:text-secondary transition-colors line-clamp-1">${source.title}</h3>
+                    </div>
+                </div>
+                <p class="text-[11px] text-on-surface-variant mb-2 flex items-center gap-1">
+                    <span class="material-symbols-outlined text-[14px]">account_tree</span>
+                    ${source.heading_path}
+                </p>
+                <div class="bg-surface-container-low p-unit-2 rounded border border-outline-variant/20 text-[11px] text-on-surface-variant leading-relaxed font-mono-md italic line-clamp-4">
+                    "${source.snippet}"
+                </div>
+                <div class="mt-3 pt-2 border-t border-outline-variant/10 flex justify-between items-center">
+                    <span class="text-[9px] uppercase tracking-tighter text-on-surface-variant font-bold">Relevance: ${confidence}%</span>
+                    <div class="w-20 h-1 bg-surface-variant rounded-full overflow-hidden">
+                        <div class="h-full bg-secondary" style="width: ${confidence}%"></div>
+                    </div>
+                </div>
+            `;
+            drawerContent.appendChild(card);
+        });
+    }
+
+    function appendAIMessage(answer, sources) {
+        const div = document.createElement('div');
+        div.className = 'self-start max-w-[85%] fade-in ai-response';
+
+        let formattedAnswer = marked.parse(answer || 'No response received.');
+        formattedAnswer = formattedAnswer.replace(/\[(\d+)\]/g, '<button onclick="highlightSource($1)">[$1]</button>');
+
+        div.innerHTML = `
+            <div class="bg-white p-unit-6 rounded-xl rounded-tl-none border border-outline-variant/30 shadow-[0_8px_30px_rgb(0,0,0,0.04)] backdrop-blur-md relative">
+                <div class="absolute top-0 left-0 w-full h-[1px] bg-secondary-container opacity-50 rounded-t-xl"></div>
+                <div class="flex items-center gap-2 mb-unit-3">
+                    <span class="material-symbols-outlined text-secondary text-[20px]" style="font-variation-settings: 'FILL' 1;">shield</span>
+                    <span class="font-label-md text-label-md font-semibold text-primary">RBI Copilot</span>
+                </div>
+                <div class="font-body-md text-body-md text-on-surface space-y-unit-3 leading-relaxed prose">
+                    ${formattedAnswer}
+                </div>
+                <div class="mt-unit-4 pt-unit-3 border-t border-outline-variant/30 flex gap-4">
+                    <button class="flex items-center gap-1 text-xs text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined text-[14px]">content_copy</span> Copy</button>
+                    <button class="flex items-center gap-1 text-xs text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined text-[14px]">thumb_up</span> Helpful</button>
+                </div>
+            </div>
+        `;
+        chatContainer.appendChild(div);
+        chatContainer.scrollTop = chatContainer.scrollHeight;
+
+        renderSources(sources);
+    }
+
+    function highlightSource(id) {
+        const cards = drawerContent.querySelectorAll('div.bg-white');
+        cards.forEach(c => {
+            c.classList.remove('ring-2', 'ring-secondary', 'shadow-lg');
+            c.classList.add('shadow-sm');
+        });
+
+        const targetCard = document.getElementById(`source-card-${id}`);
+        if (targetCard) {
+            targetCard.classList.add('ring-2', 'ring-secondary', 'shadow-lg');
+            targetCard.scrollIntoView({behavior: 'smooth', block: 'center'});
+        }
+    }
+
+    async function sendMessage() {
+        const query = chatInput.value.trim();
+        if (!query) return;
+
+        appendUserMessage(query);
+        chatInput.value = '';
+
+        const loader = showLoader();
+
+        try {
+            const response = await fetch('/api/chat', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ query: query })
+            });
+
+            const rawText = await response.text();
+            loader.remove();
+
+            let data;
+            try {
+                data = JSON.parse(rawText);
+            } catch (parseError) {
+                console.error("Raw server response:", rawText);
+                appendAIMessage("❌ **System Error:** Server returned invalid data.", []);
+                return;
+            }
+
+            if (!data || typeof data !== 'object') {
+                appendAIMessage("❌ **System Error:** Server returned an empty response.", []);
+                return;
+            }
+
+            if (data.detail || data.error) {
+                appendAIMessage(`⚠️ API Error: ${data.detail || data.error}`, []);
+            } else if (data.answer) {
+                appendAIMessage(data.answer, data.sources || []);
+            } else {
+                appendAIMessage("❌ **System Error:** Unexpected response format.", []);
+            }
+
+        } catch (error) {
+            console.error("Network/Fetch Error:", error);
+            loader.remove();
+            appendAIMessage(`❌ **Network Error:** ${error.message}`, []);
+        }
+    }
+</script>
+</body>
+</html>

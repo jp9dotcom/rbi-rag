@@ -1,0 +1,262 @@
+{
+  "created_at": "2026-08-12T16:31:01.396686",
+  "total_questions": 15,
+  "retrieval_hit_at_3_pct": 100.0,
+  "avg_context_recall_pct": 95.6,
+  "avg_retrieval_latency_ms": 28,
+  "results": [
+    {
+      "question": "What are the rules for cryptographic controls in AIFIs?",
+      "expected_doc": "Cybersecurity",
+      "retrieval_hit": true,
+      "keyword_recall": 1.0,
+      "keywords_found": [
+        "key length",
+        "cipher suites",
+        "protocols"
+      ],
+      "top_titles": [
+        "All India Financial Institutions – Cybersecurity, Technology Risk, Resilience and Assurance Framework",
+        "All India Financial Institutions – Cybersecurity, Technology Risk, Resilience and Assurance Framework",
+        "All India Financial Institutions – Cybersecurity, Technology Risk, Resilience and Assurance Framework"
+      ],
+      "latency_ms": 122
+    },
+    {
+      "question": "What should the Cyber Crisis Management Plan cover?",
+      "expected_doc": "Cybersecurity",
+      "retrieval_hit": true,
+      "keyword_recall": 1.0,
+      "keywords_found": [
+        "detection",
+        "containment",
+        "recovery"
+      ],
+      "top_titles": [
+        "All India Financial Institutions – Cybersecurity, Technology Risk, Resilience and Assurance Framework",
+        "All India Financial Institutions – Cybersecurity, Technology Risk, Resilience and Assurance Framework",
+        "All India Financial Institutions – Cybersecurity, Technology Risk, Resilience and Assurance Framework"
+      ],
+      "latency_ms": 16
+    },
+    {
+      "question": "How should customers be educated about cybersecurity risks?",
+      "expected_doc": "Cybersecurity",
+      "retrieval_hit": true,
+      "keyword_recall": 1.0,
+      "keywords_found": [
+        "phishing",
+        "credentials",
+        "otp"
+      ],
+      "top_titles": [
+        "All India Financial Institutions – Cybersecurity, Technology Risk, Resilience and Assurance Framework",
+        "All India Financial Institutions – Cybersecurity, Technology Risk, Resilience and Assurance Framework",
+        "All India Financial Institutions – Cybersecurity, Technology Risk, Resilience and Assurance Framework"
+      ],
+      "latency_ms": 23
+    },
+    {
+      "question": "What are the eligibility norms for statutory auditors?",
+      "expected_doc": "Statutory Audit",
+      "retrieval_hit": true,
+      "keyword_recall": 1.0,
+      "keywords_found": [
+        "eligibility",
+        "partners",
+        "chartered"
+      ],
+      "top_titles": [
+        "Commercial Banks – Statutory Audit",
+        "Commercial Banks – Statutory Audit",
+        "Commercial Banks – Statutory Audit"
+      ],
+      "latency_ms": 25
+    },
+    {
+      "question": "How should assets be classified and provisioned?",
+      "expected_doc": "Asset Classification",
+      "retrieval_hit": true,
+      "keyword_recall": 1.0,
+      "keywords_found": [
+        "provisioning",
+        "npa",
+        "classification"
+      ],
+      "top_titles": [
+        "Commercial Banks - Asset Classification, Provisioning and income recognition",
+        "Commercial Banks - Asset Classification, Provisioning and income recognition",
+        "Commercial Banks - Asset Classification, Provisioning and income recognition"
+      ],
+      "latency_ms": 24
+    },
+    {
+      "question": "What is the capital charge for credit risk under the standardised approach?",
+      "expected_doc": "Capital Charge",
+      "retrieval_hit": true,
+      "keyword_recall": 1.0,
+      "keywords_found": [
+        "capital charge",
+        "credit risk",
+        "standardised"
+      ],
+      "top_titles": [
+        "Commercial Banks - Capital Charge for Credit Risk –Standardised Approach",
+        "Commercial Banks - Capital Charge for Credit Risk –Standardised Approach",
+        "Commercial Banks - Capital Charge for Credit Risk –Standardised Approach"
+      ],
+      "latency_ms": 23
+    },
+    {
+      "question": "What are the directions for the compliance function in banks?",
+      "expected_doc": "Compliance Function",
+      "retrieval_hit": true,
+      "keyword_recall": 0.67,
+      "keywords_found": [
+        "compliance",
+        "bank"
+      ],
+      "top_titles": [
+        "Commercial Banks - Compliance Function Directions",
+        "Commercial Banks - Compliance Function Directions",
+        "Commercial Banks - Compliance Function Directions"
+      ],
+      "latency_ms": 24
+    },
+    {
+      "question": "What is the role of the internal audit function?",
+      "expected_doc": "Internal Audit",
+      "retrieval_hit": true,
+      "keyword_recall": 1.0,
+      "keywords_found": [
+        "internal audit",
+        "audit",
+        "risk"
+      ],
+      "top_titles": [
+        "Commercial Banks - Internal Audit Function",
+        "Commercial Banks - Compliance Function Directions",
+        "Commercial Banks - Internal Audit Function"
+      ],
+      "latency_ms": 24
+    },
+    {
+      "question": "What are the concurrent audit directions for commercial banks?",
+      "expected_doc": "Concurrent Audit",
+      "retrieval_hit": true,
+      "keyword_recall": 1.0,
+      "keywords_found": [
+        "concurrent audit",
+        "audit",
+        "bank"
+      ],
+      "top_titles": [
+        "Commercial Banks – Concurrent Audit Directions",
+        "Commercial Banks – Concurrent Audit Directions",
+        "Commercial Banks – Concurrent Audit Directions"
+      ],
+      "latency_ms": 23
+    },
+    {
+      "question": "What security controls apply to internet banking?",
+      "expected_doc": "Digital Payment Security",
+      "retrieval_hit": true,
+      "keyword_recall": 1.0,
+      "keywords_found": [
+        "authentication",
+        "internet banking",
+        "security"
+      ],
+      "top_titles": [
+        "Commercial Banks – Digital Payment Security Controls Directions",
+        "Commercial Banks – Digital Payment Security Controls Directions",
+        "Commercial Banks – Digital Payment Security Controls Directions"
+      ],
+      "latency_ms": 16
+    },
+    {
+      "question": "What is the framework for fraud risk management?",
+      "expected_doc": "Fraud Risk Management",
+      "retrieval_hit": true,
+      "keyword_recall": 1.0,
+      "keywords_found": [
+        "fraud",
+        "risk",
+        "management"
+      ],
+      "top_titles": [
+        "Commercial Banks – Fraud Risk Management",
+        "Commercial Banks – Digital Payment Security Controls Directions",
+        "Commercial Banks – Statutory Audit"
+      ],
+      "latency_ms": 16
+    },
+    {
+      "question": "What are the prudential norms for declaration of dividend?",
+      "expected_doc": "Dividend",
+      "retrieval_hit": true,
+      "keyword_recall": 0.67,
+      "keywords_found": [
+        "dividend",
+        "pat"
+      ],
+      "top_titles": [
+        "Commercial Banks – Prudential Norms on Declaration of Dividend and Remittances of Profits",
+        "Commercial Banks – Prudential Norms on Declaration of Dividend and Remittances of Profits",
+        "Commercial Banks – Prudential Norms on Declaration of Dividend and Remittances of Profits"
+      ],
+      "latency_ms": 23
+    },
+    {
+      "question": "What is the maximum eligible dividend calculation?",
+      "expected_doc": "Dividend",
+      "retrieval_hit": true,
+      "keyword_recall": 1.0,
+      "keywords_found": [
+        "dividend",
+        "percentage",
+        "profit"
+      ],
+      "top_titles": [
+        "Commercial Banks – Prudential Norms on Declaration of Dividend and Remittances of Profits",
+        "Commercial Banks – Prudential Norms on Declaration of Dividend and Remittances of Profits",
+        "Commercial Banks – Prudential Norms on Declaration of Dividend and Remittances of Profits"
+      ],
+      "latency_ms": 23
+    },
+    {
+      "question": "What supervisory returns must banks submit?",
+      "expected_doc": "Supervisory Returns",
+      "retrieval_hit": true,
+      "keyword_recall": 1.0,
+      "keywords_found": [
+        "returns",
+        "supervisory",
+        "bank"
+      ],
+      "top_titles": [
+        "Commercial Banks – Supervisory Returns",
+        "Commercial Banks – Supervisory Returns",
+        "Commercial Banks – Supervisory Returns"
+      ],
+      "latency_ms": 24
+    },
+    {
+      "question": "How is vigilance defined in bank management?",
+      "expected_doc": "Miscellaneous",
+      "retrieval_hit": true,
+      "keyword_recall": 1.0,
+      "keywords_found": [
+        "vigilance",
+        "management",
+        "corruption"
+      ],
+      "top_titles": [
+        "Commercial Banks – Miscellaneous Supervisory Directions",
+        "Commercial Banks – Miscellaneous Supervisory Directions",
+        "Commercial Banks – Miscellaneous Supervisory Directions"
+      ],
+      "latency_ms": 15
+    }
+  ]
+}
